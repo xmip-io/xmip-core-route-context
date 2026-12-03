@@ -34,6 +34,10 @@ impl Source for ContextSource {
         }
         Ok(Box::new(Key(name.to_string())))
     }
+
+    fn holds_whole(&self) -> Option<&'static str> {
+        None
+    }
 }
 
 /// One context key.
